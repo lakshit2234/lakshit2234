@@ -671,11 +671,11 @@ Hybrid LSTM prior + conditional residual DDPM for context-aware behavioral traje
 <summary><b>⚡ &nbsp; Recent Activity</b> &nbsp;<sub>(auto-updates daily via GitHub Actions — requires activity.yml workflow, provided)</sub></summary>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#31](https://github.com/lakshit2234/tac-risk-gate/pull/31) in [lakshit2234/tac-risk-gate](https://github.com/lakshit2234/tac-risk-gate)
-2. 💪 Opened PR [#31](https://github.com/lakshit2234/tac-risk-gate/pull/31) in [lakshit2234/tac-risk-gate](https://github.com/lakshit2234/tac-risk-gate)
-3. 🎉 Merged PR [#30](https://github.com/lakshit2234/tac-risk-gate/pull/30) in [lakshit2234/tac-risk-gate](https://github.com/lakshit2234/tac-risk-gate)
-4. 💪 Opened PR [#30](https://github.com/lakshit2234/tac-risk-gate/pull/30) in [lakshit2234/tac-risk-gate](https://github.com/lakshit2234/tac-risk-gate)
-5. 🎉 Merged PR [#29](https://github.com/lakshit2234/tac-risk-gate/pull/29) in [lakshit2234/tac-risk-gate](https://github.com/lakshit2234/tac-risk-gate)
+1. 🎉 Merged PR [#3](https://github.com/lakshit2234/SAGE/pull/3) in [lakshit2234/SAGE](https://github.com/lakshit2234/SAGE)
+2. 🎉 Merged PR [#2](https://github.com/Faiza-Bagban/AutoStartup-Simulator/pull/2) in [Faiza-Bagban/AutoStartup-Simulator](https://github.com/Faiza-Bagban/AutoStartup-Simulator)
+3. 🎉 Merged PR [#31](https://github.com/lakshit2234/tac-risk-gate/pull/31) in [lakshit2234/tac-risk-gate](https://github.com/lakshit2234/tac-risk-gate)
+4. 💪 Opened PR [#31](https://github.com/lakshit2234/tac-risk-gate/pull/31) in [lakshit2234/tac-risk-gate](https://github.com/lakshit2234/tac-risk-gate)
+5. 🎉 Merged PR [#30](https://github.com/lakshit2234/tac-risk-gate/pull/30) in [lakshit2234/tac-risk-gate](https://github.com/lakshit2234/tac-risk-gate)
 <!--END_SECTION:activity-->
 
 </details>
