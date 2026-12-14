@@ -671,11 +671,11 @@ Hybrid LSTM prior + conditional residual DDPM for context-aware behavioral traje
 <summary><b>⚡ &nbsp; Recent Activity</b> &nbsp;<sub>(auto-updates daily via GitHub Actions — requires activity.yml workflow, provided)</sub></summary>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#38](https://github.com/lakshit2234/tac-risk-gate/pull/38) in [lakshit2234/tac-risk-gate](https://github.com/lakshit2234/tac-risk-gate)
-2. 💪 Opened PR [#38](https://github.com/lakshit2234/tac-risk-gate/pull/38) in [lakshit2234/tac-risk-gate](https://github.com/lakshit2234/tac-risk-gate)
-3. 🎉 Merged PR [#37](https://github.com/lakshit2234/tac-risk-gate/pull/37) in [lakshit2234/tac-risk-gate](https://github.com/lakshit2234/tac-risk-gate)
-4. 💪 Opened PR [#37](https://github.com/lakshit2234/tac-risk-gate/pull/37) in [lakshit2234/tac-risk-gate](https://github.com/lakshit2234/tac-risk-gate)
-5. 🎉 Merged PR [#36](https://github.com/lakshit2234/tac-risk-gate/pull/36) in [lakshit2234/tac-risk-gate](https://github.com/lakshit2234/tac-risk-gate)
+1. 🎉 Merged PR [#39](https://github.com/lakshit2234/tac-risk-gate/pull/39) in [lakshit2234/tac-risk-gate](https://github.com/lakshit2234/tac-risk-gate)
+2. 💪 Opened PR [#39](https://github.com/lakshit2234/tac-risk-gate/pull/39) in [lakshit2234/tac-risk-gate](https://github.com/lakshit2234/tac-risk-gate)
+3. 🎉 Merged PR [#38](https://github.com/lakshit2234/tac-risk-gate/pull/38) in [lakshit2234/tac-risk-gate](https://github.com/lakshit2234/tac-risk-gate)
+4. 💪 Opened PR [#38](https://github.com/lakshit2234/tac-risk-gate/pull/38) in [lakshit2234/tac-risk-gate](https://github.com/lakshit2234/tac-risk-gate)
+5. 🎉 Merged PR [#37](https://github.com/lakshit2234/tac-risk-gate/pull/37) in [lakshit2234/tac-risk-gate](https://github.com/lakshit2234/tac-risk-gate)
 <!--END_SECTION:activity-->
 
 </details>
