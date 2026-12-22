@@ -671,8 +671,8 @@ Hybrid LSTM prior + conditional residual DDPM for context-aware behavioral traje
 <summary><b>⚡ &nbsp; Recent Activity</b> &nbsp;<sub>(auto-updates daily via GitHub Actions — requires activity.yml workflow, provided)</sub></summary>
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#39](https://github.com/lakshit2234/tac-risk-gate/pull/39) in [lakshit2234/tac-risk-gate](https://github.com/lakshit2234/tac-risk-gate)
-2. 💪 Opened PR [#39](https://github.com/lakshit2234/tac-risk-gate/pull/39) in [lakshit2234/tac-risk-gate](https://github.com/lakshit2234/tac-risk-gate)
+1. 🚀 Published release [SPECTRAFL v1.0.1 code and split](https://github.com/lakshit2234/Deep-transfer-learning-disfluency/releases/tag/v1.0.1) in [lakshit2234/Deep-transfer-learning-disfluency](https://github.com/lakshit2234/Deep-transfer-learning-disfluency)
+2. 🚀 Published release [SPECTRAFL v1.0 code and split](https://github.com/lakshit2234/Deep-transfer-learning-disfluency/releases/tag/v1.0) in [lakshit2234/Deep-transfer-learning-disfluency](https://github.com/lakshit2234/Deep-transfer-learning-disfluency)
 3. 🎉 Merged PR [#38](https://github.com/lakshit2234/tac-risk-gate/pull/38) in [lakshit2234/tac-risk-gate](https://github.com/lakshit2234/tac-risk-gate)
 4. 💪 Opened PR [#38](https://github.com/lakshit2234/tac-risk-gate/pull/38) in [lakshit2234/tac-risk-gate](https://github.com/lakshit2234/tac-risk-gate)
 5. 🎉 Merged PR [#37](https://github.com/lakshit2234/tac-risk-gate/pull/37) in [lakshit2234/tac-risk-gate](https://github.com/lakshit2234/tac-risk-gate)
